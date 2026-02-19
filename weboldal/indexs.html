@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REMNANT_FOX</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --orange:#ff4500;
+  --dark:#0a0a0a;
+  --card:#111;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Orbitron',sans-serif;
+  background:var(--dark);
+  color:white;
+}
+
+/* Egyedi görgetősáv */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #000; }
+::-webkit-scrollbar-thumb { background: var(--orange); border-radius: 10px; }
+
+nav{
+  width:100%;
+  padding:20px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#000;
+  border-bottom:1px solid var(--orange);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo{
+  color:var(--orange);
+  font-weight:bold;
+  letter-spacing:2px;
+  text-decoration: none;
+}
+
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background: radial-gradient(circle at center, rgba(255,69,0,0.1) 0%, rgba(10,10,10,1) 70%);
+}
+
+.hero h1{
+  font-size:60px;
+  color:var(--orange);
+  text-shadow:0 0 15px var(--orange);
+}
+
+.hero p{
+  margin-top:10px;
+  color:#aaa;
+}
+
+.buttons{
+  margin-top:30px;
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.btn{
+  padding:15px 30px;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+  transition:0.3s;
+  color: white;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.twitch{background:#6441a5;}
+.discord{background:#5865f2;}
+.youtube{background:#ff0000;}
+.support-btn{background: var(--orange); color: black;}
+
+.section{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.section h2{
+  margin-bottom:25px;
+  letter-spacing: 3px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border-radius:20px;
+  border:1px solid rgba(255,69,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  border-color:var(--orange);
+  box-shadow: 0 0 20px rgba(255,69,0,0.1);
+}
+
+iframe{
+  width:100%;
+  border-radius:10px;
+}
+
+footer{
+  padding:30px;
+  text-align:center;
+  color:#666;
+  border-top:1px solid var(--orange);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="indexs.html" class="logo">REMNANT_FOX</a>
+  <a href="support.html" class="btn support-btn" style="padding: 10px 20px; font-size: 12px;">TÁMOGATÁS</a>
+</nav>
+
+<div class="hero">
+  <h1>REMNANT_FOX</h1>
+  <p>Közösség • Élő adások • Tartalom</p>
+
+  <div class="buttons">
+    <a href="https://www.twitch.tv/remnant_fox" target="_blank" class="btn twitch">Twitch</a>
+    <a href="https://www.youtube.com/@Remnant_Fox" target="_blank" class="btn youtube">YouTube</a>
+    <a href="support.html" class="btn support-btn">Támogatás</a>
+  </div>
+</div>
+
+<div class="section">
+  <div class="grid">
+    <div class="card">
+      <h2>Twitch</h2>
+      <p style="font-size:18px; margin:20px 0; color:#aaa;">Hamarosan</p>
+      <a href="https://www.twitch.tv/remnant_fox" target="_blank" class="btn twitch">Csatorna</a>
+    </div>
+
+    <div class="card">
+      <h2>YouTube</h2>
+      <iframe height="200" src="https://www.youtube.com/embed/DXPVvWjjHe4" frameborder="0" allowfullscreen></iframe>
+      <br><br>
+      <iframe src="https://socialcounts.org/youtube-live-subscriber-count/UCCDWktmy54AHSWh1j2v_Tkw/embed" style="height:90px; border:none;"></iframe>
+    </div>
+
+    <div class="card" style="border: 1px dashed var(--orange);">
+      <h2>Támogatás</h2>
+      <p style="margin: 20px 0; color: #888;">Segítsd a csatorna fejlődését közvetlenül!</p>
+      <a href="support.html" class="btn support-btn" style="display: block;">Tovább a támogatáshoz</a>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Discord</h2>
+  <div class="grid">
+    <div class="card" style="grid-column: 1 / -1; max-width: 600px; margin: auto;">
+      <a href="#" class="btn discord" style="display:block; margin-bottom:15px;">Csatlakozás a szerverhez</a>
+      <iframe src="https://discord.com/widget?id=1338573215161090151&theme=dark" height="300" allowtransparency="true" frameborder="0"></iframe>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2026 REMNANT_FOX
+</footer>
+
+</body>
+</html>

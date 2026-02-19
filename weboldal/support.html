@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REMNANT_FOX | Támogatás</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --orange: #ff4500;
+            --dark: #0a0a0a;
+            --card: #111;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background: var(--dark);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Egyedi görgetősáv */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: var(--orange); border-radius: 10px; }
+
+        nav {
+            width: 100%;
+            padding: 20px 40px;
+            background: #000;
+            border-bottom: 1px solid var(--orange);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--orange);
+            font-weight: bold;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: clamp(30px, 8vw, 50px);
+            color: var(--orange);
+            margin-bottom: 15px;
+            text-shadow: 0 0 15px var(--orange);
+        }
+
+        .sub-text {
+            color: #aaa;
+            margin-bottom: 40px;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        .support-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        .support-card {
+            background: var(--card);
+            padding: 40px 30px;
+            border-radius: 20px;
+            border: 1px dashed rgba(255, 69, 0, 0.3);
+            transition: 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .support-card:hover {
+            border: 1px solid var(--orange);
+            box-shadow: 0 0 30px rgba(255, 69, 0, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .btn {
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+            color: white;
+            text-align: center;
+        }
+
+        .paypal { background: #0070ba; }
+        .streamlabs { background: #31fb9a; color: #000; }
+        
+        .back-btn { 
+            margin-top: 50px;
+            padding: 10px 20px;
+            border: 1px solid #333;
+            color: #666;
+            font-size: 14px;
+        }
+        .back-btn:hover { 
+            color: white; 
+            border-color: var(--orange); 
+            background: rgba(255, 69, 0, 0.05);
+        }
+
+        footer {
+            padding: 20px;
+            text-align: center;
+            color: #444;
+            font-size: 12px;
+            border-top: 1px solid #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="indexs.html" class="logo">REMNANT_FOX</a>
+    </nav>
+
+    <div class="container">
+        <h1>TÁMOGATÁS</h1>
+        <p class="sub-text">Köszönöm, hogy megfordult a fejedben a csatorna támogatása! Minden forintot a technikai felszerelés és a tartalom javítására fordítok.</p>
+
+        <div class="support-grid">
+            <div class="support-card">
+                <div>
+                    <h2 style="margin-bottom: 10px;">PayPal</h2>
+                    <p style="color:#888; font-size: 14px;">Közvetlen támogatás, ha nem fontos, hogy kiírja a stream.</p>
+                </div>
+                <a href="https://www.paypal.me/FELHASZNALONEVED" target="_blank" class="btn paypal">Küldés PayPal-al</a>
+            </div>
+
+            <div class="support-card">
+                <div>
+                    <h2 style="margin-bottom: 10px;">Streamlabs</h2>
+                    <p style="color:#888; font-size: 14px;">A támogatásod megjelenik az élő adásban egy egyedi üzenettel.</p>
+                </div>
+                <a href="https://streamlabs.com/FELHASZNALONEVED/tip" target="_blank" class="btn streamlabs">Donation / Tip</a>
+            </div>
+        </div>
+
+        <a href="indexs.html" class="btn back-btn">← VISSZA A FŐOLDALRA</a>
+    </div>
+
+    <footer>
+        © 2026 REMNANT_FOX | Köszönet minden támogatásért!
+    </footer>
+
+</body>
+</html>
